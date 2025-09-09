@@ -1,0 +1,8 @@
+[
+  {
+    "name": "buscar_por_id",
+    "params": ["id"],
+    "sql": "SELECT * FROM TIENDA WHERE id <> ?"
+  }
+]
+

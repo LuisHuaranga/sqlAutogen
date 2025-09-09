@@ -1,0 +1,8 @@
+
+-- Tabla clientes
+CREATE TABLE IF NOT EXISTS TIENDA(
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  nombre TEXT NOT NULL,
+  precio REAL NOT NULL,
+  fecha_compra TEXT
+);
